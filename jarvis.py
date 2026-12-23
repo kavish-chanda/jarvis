@@ -34,7 +34,7 @@ WAKE_WORD = "jarvis"
 MODEL = "llama3.2"  # must match the model you pulled with: ollama pull llama3.2
 OLLAMA_URL = "http://localhost:11434/api/chat"
 
-# Add your own apps here: spoken name -> command to run
+
 APPS = {
     "notepad": "notepad",
     "calculator": "calc",
